@@ -1,0 +1,134 @@
+/* @media (max-width: 768px) {
+    .Sidebar {
+        display: none;
+    }
+
+}
+
+@media (max-width: 1200px) {
+    .Sidebar {
+        width: 5%;
+        padding: 0;
+        height: 100vh;
+        position: fixed;
+        overflow-y: auto;
+        background-color: #eeeeee;
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6,
+        p,
+        b,
+        a,
+        span {
+            display: none !important;
+        }
+
+        i {
+            text-align: center !important;
+            margin: auto !important;
+            padding: 0 !important;
+        }        
+    }
+
+} */
+/* ===================== Responsive Design ===================== */
+@media (max-width: 600px) {
+    .Sidebar {
+        display: none;
+    }
+
+    .container {
+        width: 95%;
+        margin: auto;
+    }
+
+    .dashboard-header,
+    .Summary-Cards {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .dashboard-content {
+        grid-template-columns: 1fr;
+    }
+
+    h1 {
+        font-size: 36px;
+    }
+
+    .Create-account,
+    .Add-card {
+        width: 95%;
+    }
+
+    .nn {
+        grid-template-columns: 1fr;
+    }
+
+    .icons .fa-solid {
+        font-size: 18px;
+        padding: 6px;
+    }
+
+    .Row-in-table {
+        grid-template-columns: 1fr 1fr; 
+        padding: 10px 5px;
+        gap: 10px;
+        text-align: right;
+    }
+
+    .transactions-grid-container .d-flex .icon-blue,
+    .transactions-grid-container .d-flex .icon-gray {
+        display: none;
+    }
+
+    .Recent-activities>h3,
+    .Monthly-bills>h3 {
+        margin-right: 10px;
+    }
+}
+
+@media (max-width: 992px) {
+    .Sidebar {
+        width: 20%;
+        padding: 5px;
+
+        
+    }
+
+    .container {
+        width: 78%;
+        margin: auto;
+        margin-right: 22%;
+    }
+    .Summary-Cards {
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+    }
+
+    .Summary-Cards .card:last-child {
+        grid-column: span 2;
+    }
+
+    h1 {
+        font-size: 40px;
+    }
+
+    .dashboard-content {
+        grid-template-columns: 1fr;
+    }
+
+    .nn {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .Row-in-table {
+        grid-template-columns: 1.5fr 1fr 1fr 0.8fr 0.8fr;
+        padding: 10px 5px;
+    }
+}
